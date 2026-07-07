@@ -182,7 +182,7 @@ This application provides **legal information and educational guidance only**. I
 
 **Parth Kawade**
 
-B.E. Computer Engineering
+B.E. Computer Science and Engineering
 
 ---
 
